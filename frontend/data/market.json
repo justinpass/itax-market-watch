@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:55:08Z",
+  "generated_at": "2026-12-08T18:12:33Z",
   "segments": [
     {
       "id": "global-tax",
@@ -370,6 +370,20 @@
       "topic": "VAT",
       "importance": 78,
       "summary": "Member States will be able to continue using these measures against VAT fraud while preparing for the new digital reporting rules under VAT in the Digital Age.",
+      "business_impact": "Map affected transaction flows, invoicing logic, reporting fields and implementation dates.",
+      "client_question": "Which transaction flows, invoices or reporting systems need to change?"
+    },
+    {
+      "id": "fb243b3a11d0e4",
+      "title": "VAT obligations for electricity suppliers made simpler",
+      "source": "European Commission Taxation and Customs",
+      "url": "https://taxation-customs.ec.europa.eu/news/vat-obligations-electricity-suppliers-made-simpler-2026-12-08_en",
+      "published": "2026-12-08",
+      "date_basis": "retrieved",
+      "jurisdiction": "European Union",
+      "topic": "VAT",
+      "importance": 78,
+      "summary": "From 1 January 2027, businesses supplying electricity to consumers at charging points in different Member States can declare and pay VAT through a single registration.",
       "business_impact": "Map affected transaction flows, invoicing logic, reporting fields and implementation dates.",
       "client_question": "Which transaction flows, invoices or reporting systems need to change?"
     },
