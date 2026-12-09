@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:42:39Z",
+  "generated_at": "2026-12-09T20:45:58Z",
   "segments": [
     {
       "id": "global-tax",
@@ -369,7 +369,7 @@
       "jurisdiction": "European Union",
       "topic": "VAT",
       "importance": 78,
-      "summary": "Member States will be able to continue using these measures against VAT fraud while preparing for the new digital reporting rules under VAT in the Digital Age.",
+      "summary": "Official-source update. Open the source for the full text.",
       "business_impact": "Map affected transaction flows, invoicing logic, reporting fields and implementation dates.",
       "client_question": "Which transaction flows, invoices or reporting systems need to change?"
     },
@@ -383,7 +383,7 @@
       "jurisdiction": "European Union",
       "topic": "VAT",
       "importance": 78,
-      "summary": "From 1 January 2027, businesses supplying electricity to consumers at charging points in different Member States can declare and pay VAT through a single registration.",
+      "summary": "Official-source update. Open the source for the full text.",
       "business_impact": "Map affected transaction flows, invoicing logic, reporting fields and implementation dates.",
       "client_question": "Which transaction flows, invoices or reporting systems need to change?"
     },
