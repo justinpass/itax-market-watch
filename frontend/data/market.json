@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:53:49Z",
+  "generated_at": "2026-12-16T17:07:18Z",
   "segments": [
     {
       "id": "global-tax",
@@ -650,6 +650,20 @@
       "topic": "DISC",
       "importance": 58,
       "summary": "Short and easy-to-follow tax information to share with taxpayers, businesses and tax professionals on digital platforms.",
+      "business_impact": "Identify new reporting fields, system changes, ownership and evidence needed for compliance.",
+      "client_question": "What new reporting obligation or system control is required?"
+    },
+    {
+      "id": "f927cf9b20b66c",
+      "title": "Agent Update: issue 150",
+      "source": "HMRC news",
+      "url": "https://www.gov.uk/government/publications/agent-update-issue-150",
+      "published": "2026-12-16",
+      "date_basis": "published",
+      "jurisdiction": "United Kingdom",
+      "topic": "DISC",
+      "importance": 58,
+      "summary": "Use the Agent Update to get updates and information from HMRC if you're a tax agent or adviser.",
       "business_impact": "Identify new reporting fields, system changes, ownership and evidence needed for compliance.",
       "client_question": "What new reporting obligation or system control is required?"
     },
