@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:54:53Z",
+  "generated_at": "2026-12-17T21:59:36Z",
   "segments": [
     {
       "id": "global-tax",
@@ -354,8 +354,8 @@
       "date_basis": "retrieved",
       "jurisdiction": "European Union",
       "topic": "DEAL",
-      "importance": 82,
-      "summary": "On Monday 7 December 2026, a signing ceremony marked an important step towards the extension of the Carbon Border Adjustment Mechanism (CBAM) to the European Economic Area (EEA).",
+      "importance": 78,
+      "summary": "Official-source update. Open the source for the full text.",
       "business_impact": "Assess transaction economics, customs or restructuring consequences and implementation dependencies.",
       "client_question": "What could change the transaction economics or implementation plan?"
     },
@@ -398,6 +398,20 @@
       "topic": "US",
       "importance": 78,
       "summary": "IR-2026-151, Dec. 11, 2026 — The Internal Revenue Service today reminded taxpayers they can potentially avoid penalties related to reporting of digital asset income by reviewing and amending previously filed tax returns and paying any additional tax owed.",
+      "business_impact": "Identify US-linked entities and transactions that may need modelling, process or reporting changes.",
+      "client_question": "Which US-linked business flows need to be recalculated or re-documented?"
+    },
+    {
+      "id": "2c90839983b630",
+      "title": "IRS extends penalty relief for dyed diesel fuel reporting",
+      "source": "IRS newsroom",
+      "url": "https://www.irs.gov/newsroom/irs-extends-penalty-relief-for-dyed-diesel-fuel-reporting",
+      "published": "2026-12-17",
+      "date_basis": "retrieved",
+      "jurisdiction": "United States",
+      "topic": "US",
+      "importance": 78,
+      "summary": "IR-2026-152, Dec. 17, 2026 — The IRS today announced that it is extending nationwide penalty, reporting and recordkeeping relief for dyed diesel fuel for three months, through March 31, 2027.",
       "business_impact": "Identify US-linked entities and transactions that may need modelling, process or reporting changes.",
       "client_question": "Which US-linked business flows need to be recalculated or re-documented?"
     },
