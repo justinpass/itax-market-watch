@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:35:36Z",
+  "generated_at": "2026-12-18T21:54:19Z",
   "segments": [
     {
       "id": "global-tax",
@@ -442,6 +442,20 @@
       "summary": "On 10 December 2026, DG TAXUD- the Directorate General for Taxation and Customs Union- held its 3rd online conference organised by the Project Group on the EU Customs Certificate of Recognition.",
       "business_impact": "Map affected transaction flows, invoicing logic, reporting fields and implementation dates.",
       "client_question": "Which transaction flows, invoices or reporting systems need to change?"
+    },
+    {
+      "id": "80320d897f5b82",
+      "title": "CBAM Operator’s Emissions Report template is now available",
+      "source": "European Commission Taxation and Customs",
+      "url": "https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en",
+      "published": "2026-12-18",
+      "date_basis": "retrieved",
+      "jurisdiction": "European Union",
+      "topic": "DEAL",
+      "importance": 78,
+      "summary": "On 18 December 2026, the European Commission published the CBAM Operator’s Emissions Report template.",
+      "business_impact": "Assess transaction economics, customs or restructuring consequences and implementation dependencies.",
+      "client_question": "What could change the transaction economics or implementation plan?"
     },
     {
       "id": "e9b954c1205282",
