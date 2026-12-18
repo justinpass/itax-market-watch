@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:12:32Z",
+  "generated_at": "2026-12-18T12:35:36Z",
   "segments": [
     {
       "id": "global-tax",
@@ -360,6 +360,20 @@
       "client_question": "What could change the transaction economics or implementation plan?"
     },
     {
+      "id": "7d4cea398a1adb",
+      "title": "CBAM: A conversation on the carbon price deduction",
+      "source": "European Commission Taxation and Customs",
+      "url": "https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-18_en",
+      "published": "2026-12-18",
+      "date_basis": "retrieved",
+      "jurisdiction": "European Union",
+      "topic": "DEAL",
+      "importance": 82,
+      "summary": "The European Commission has released the fifth in a series of online information sessions on the implementation of the EU’s Carbon Border Adjustment Mechanism (CBAM).",
+      "business_impact": "Assess transaction economics, customs or restructuring consequences and implementation dependencies.",
+      "client_question": "What could change the transaction economics or implementation plan?"
+    },
+    {
       "id": "a102943cca7fa7",
       "title": "Treasury, IRS issue final rules to help hardworking Americans build a financially secure retirement",
       "source": "IRS newsroom",
@@ -414,6 +428,20 @@
       "summary": "IR-2026-152, Dec. 17, 2026 — The IRS today announced that it is extending nationwide penalty, reporting and recordkeeping relief for dyed diesel fuel for three months, through March 31, 2027.",
       "business_impact": "Identify US-linked entities and transactions that may need modelling, process or reporting changes.",
       "client_question": "Which US-linked business flows need to be recalculated or re-documented?"
+    },
+    {
+      "id": "70ae7ae38f4294",
+      "title": "Sharing knowledge and innovation: the European Commission conference explores AI in customs education",
+      "source": "European Commission Taxation and Customs",
+      "url": "https://taxation-customs.ec.europa.eu/news/sharing-knowledge-and-innovation-european-commission-conference-explores-ai-customs-education-2026-12-18_en",
+      "published": "2026-12-18",
+      "date_basis": "retrieved",
+      "jurisdiction": "European Union",
+      "topic": "VAT",
+      "importance": 78,
+      "summary": "On 10 December 2026, DG TAXUD- the Directorate General for Taxation and Customs Union- held its 3rd online conference organised by the Project Group on the EU Customs Certificate of Recognition.",
+      "business_impact": "Map affected transaction flows, invoicing logic, reporting fields and implementation dates.",
+      "client_question": "Which transaction flows, invoices or reporting systems need to change?"
     },
     {
       "id": "e9b954c1205282",
