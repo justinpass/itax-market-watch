@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:53:52Z",
+  "generated_at": "2026-12-22T22:59:24Z",
   "segments": [
     {
       "id": "global-tax",
@@ -428,6 +428,20 @@
       "summary": "IR-2026-153, Dec. 21, 2026 — The Department of the Treasury and the IRS issued final regulations to apply and clarify the federal law regarding the eligibility requirements for taxpayer-funded refundable individual income tax credits, delivering on President Trump’s commitment to enforce our nation’s laws and ensuring tax benefits are reserved for American taxpayers.",
       "business_impact": "Identify US-linked entities and transactions that may need modelling, process or reporting changes.",
       "client_question": "Which US-linked business flows need to be recalculated or re-documented?"
+    },
+    {
+      "id": "6cca4df4aa94d2",
+      "title": "CBAM Transitional Declarant Portal closes on 4 January 2027",
+      "source": "European Commission Taxation and Customs",
+      "url": "https://taxation-customs.ec.europa.eu/news/cbam-transitional-declarant-portal-closes-4-january-2027-2026-12-22_en",
+      "published": "2026-12-22",
+      "date_basis": "retrieved",
+      "jurisdiction": "European Union",
+      "topic": "DEAL",
+      "importance": 78,
+      "summary": "As the year draws to a close, the European Commission would like to remind declarants that the CBAM Transitional Declarant Portal will close on 4 January 2027.",
+      "business_impact": "Assess transaction economics, customs or restructuring consequences and implementation dependencies.",
+      "client_question": "What could change the transaction economics or implementation plan?"
     },
     {
       "id": "e9b954c1205282",
@@ -2003,20 +2017,6 @@
       "topic": "DISC",
       "importance": 58,
       "summary": "HMRC publishes its Transformation Roadmap update.",
-      "business_impact": "Identify new reporting fields, system changes, ownership and evidence needed for compliance.",
-      "client_question": "What new reporting obligation or system control is required?"
-    },
-    {
-      "id": "6c99f3637bfa51",
-      "title": "Edition 4: Making Tax Digital for Income Tax — software developer newsletter",
-      "source": "HMRC news",
-      "url": "https://www.gov.uk/government/publications/edition-4-making-tax-digital-for-income-tax-software-developer-newsletter",
-      "published": "2026-06-30",
-      "date_basis": "published",
-      "jurisdiction": "United Kingdom",
-      "topic": "DISC",
-      "importance": 58,
-      "summary": "HMRC's newsletter for software developers for Making Tax Digital for Income Tax.",
       "business_impact": "Identify new reporting fields, system changes, ownership and evidence needed for compliance.",
       "client_question": "What new reporting obligation or system control is required?"
     }
