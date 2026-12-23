@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:38:51Z",
+  "generated_at": "2026-12-23T22:52:21Z",
   "segments": [
     {
       "id": "global-tax",
@@ -345,6 +345,20 @@
     }
   ],
   "updates": [
+    {
+      "id": "d916ab3672c527",
+      "title": "Treasury, IRS provide guidance for the Education Freedom Tax Credit",
+      "source": "IRS newsroom",
+      "url": "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-for-the-education-freedom-tax-credit",
+      "published": "2026-12-23",
+      "date_basis": "retrieved",
+      "jurisdiction": "United States",
+      "topic": "US",
+      "importance": 82,
+      "summary": "IR-2026-154, Dec. 23, 2026 — The Department of the Treasury and the IRS today issued Notice 2027-3, announcing plans to issue proposed regulations under section 530 of the Internal Revenue Code regarding Coverdell Education Savings Accounts.",
+      "business_impact": "Identify US-linked entities and transactions that may need modelling, process or reporting changes.",
+      "client_question": "Which US-linked business flows need to be recalculated or re-documented?"
+    },
     {
       "id": "d6425e741fb4d4",
       "title": "IRS reminder: Taxpayers can correct digital asset reporting errors",
@@ -2003,20 +2017,6 @@
       "topic": "DISC",
       "importance": 58,
       "summary": "HMRC is urging eligible tax advisers to register under the new mandatory requirements before 18 August 2026.",
-      "business_impact": "Identify new reporting fields, system changes, ownership and evidence needed for compliance.",
-      "client_question": "What new reporting obligation or system control is required?"
-    },
-    {
-      "id": "c63b81eb52e5a3",
-      "title": "5.6 million taxpayers check their pay in the HMRC app an average of 18 times a year",
-      "source": "HMRC news",
-      "url": "https://www.gov.uk/government/news/56-million-taxpayers-check-their-pay-in-the-hmrc-app-an-average-of-18-times-a-year",
-      "published": "2026-07-02",
-      "date_basis": "published",
-      "jurisdiction": "United Kingdom",
-      "topic": "DISC",
-      "importance": 58,
-      "summary": "HMRC publishes its Transformation Roadmap update.",
       "business_impact": "Identify new reporting fields, system changes, ownership and evidence needed for compliance.",
       "client_question": "What new reporting obligation or system control is required?"
     }
