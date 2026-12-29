@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:48:42Z",
+  "generated_at": "2026-12-29T14:56:00Z",
   "segments": [
     {
       "id": "global-tax",
@@ -594,6 +594,20 @@
       "topic": "US",
       "importance": 66,
       "summary": "IRS Commissioner discusses a range of tax administration issues.",
+      "business_impact": "Identify US-linked entities and transactions that may need modelling, process or reporting changes.",
+      "client_question": "Which US-linked business flows need to be recalculated or re-documented?"
+    },
+    {
+      "id": "18266a5987a909",
+      "title": "Thousands wrap up their tax returns over Christmas",
+      "source": "HMRC news",
+      "url": "https://www.gov.uk/government/news/thousands-wrap-up-their-tax-returns-over-christmas",
+      "published": "2026-12-29",
+      "date_basis": "published",
+      "jurisdiction": "United Kingdom",
+      "topic": "US",
+      "importance": 66,
+      "summary": "Almost 5,000 people filed their Self Assessment tax returns on Christmas Day, with more than 38,000 submitting theirs over the festive period.",
       "business_impact": "Identify US-linked entities and transactions that may need modelling, process or reporting changes.",
       "client_question": "Which US-linked business flows need to be recalculated or re-documented?"
     },
@@ -2005,20 +2019,6 @@
       "summary": "Making Tax Digital for Income Tax customers have 2 weeks to submit their first quarterly update.",
       "business_impact": "Identify US-linked entities and transactions that may need modelling, process or reporting changes.",
       "client_question": "Which US-linked business flows need to be recalculated or re-documented?"
-    },
-    {
-      "id": "15a4d31751208a",
-      "title": "Say ‘I do’ to getting your side hustle tax right",
-      "source": "HMRC news",
-      "url": "https://www.gov.uk/government/news/say-i-do-to-getting-your-side-hustle-tax-right",
-      "published": "2026-07-21",
-      "date_basis": "published",
-      "jurisdiction": "United Kingdom",
-      "topic": "DISC",
-      "importance": 58,
-      "summary": "HMRC is reminding people earning money from side hustles to check if they need to register for Self Assessment and declare their income",
-      "business_impact": "Identify new reporting fields, system changes, ownership and evidence needed for compliance.",
-      "client_question": "What new reporting obligation or system control is required?"
     }
   ]
 }
