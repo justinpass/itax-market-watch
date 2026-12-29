@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:56:00Z",
+  "generated_at": "2026-12-29T23:30:17Z",
   "segments": [
     {
       "id": "global-tax",
@@ -356,6 +356,20 @@
       "topic": "US",
       "importance": 82,
       "summary": "IR-2026-154, Dec. 23, 2026 — The Department of the Treasury and the IRS today issued Notice 2027-3, announcing plans to issue proposed regulations under section 530 of the Internal Revenue Code regarding Coverdell Education Savings Accounts.",
+      "business_impact": "Identify US-linked entities and transactions that may need modelling, process or reporting changes.",
+      "client_question": "Which US-linked business flows need to be recalculated or re-documented?"
+    },
+    {
+      "id": "fbfab6f83d3b03",
+      "title": "Treasury, IRS issue proposed regulations on new reporting for fiscal sponsorship arrangements",
+      "source": "IRS newsroom",
+      "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-new-reporting-for-fiscal-sponsorship-arrangements",
+      "published": "2026-12-29",
+      "date_basis": "retrieved",
+      "jurisdiction": "United States",
+      "topic": "US",
+      "importance": 82,
+      "summary": "IR-2026-156, Dec. 29, 2026 — The Department of the Treasury and the Internal Revenue Service today issued proposed regulations that would require public charities serving as fiscal sponsors to report information about certain fiscal sponsorship arrangements on their annual information returns.",
       "business_impact": "Identify US-linked entities and transactions that may need modelling, process or reporting changes.",
       "client_question": "Which US-linked business flows need to be recalculated or re-documented?"
     },
@@ -2005,20 +2019,6 @@
       "summary": "HMRC is urging customers who receive a Simple Assessment letter this summer to check it carefully and pay any tax owed by the deadline.",
       "business_impact": "Identify new reporting fields, system changes, ownership and evidence needed for compliance.",
       "client_question": "What new reporting obligation or system control is required?"
-    },
-    {
-      "id": "d51822c0bb5ad9",
-      "title": "Deadline approaches for first Making Tax Digital quarterly update",
-      "source": "HMRC news",
-      "url": "https://www.gov.uk/government/news/deadline-approaches-for-first-making-tax-digital-quarterly-update",
-      "published": "2026-07-23",
-      "date_basis": "published",
-      "jurisdiction": "United Kingdom",
-      "topic": "US",
-      "importance": 78,
-      "summary": "Making Tax Digital for Income Tax customers have 2 weeks to submit their first quarterly update.",
-      "business_impact": "Identify US-linked entities and transactions that may need modelling, process or reporting changes.",
-      "client_question": "Which US-linked business flows need to be recalculated or re-documented?"
     }
   ]
 }
