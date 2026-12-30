@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:12:10Z",
+  "generated_at": "2026-12-30T23:34:05Z",
   "segments": [
     {
       "id": "global-tax",
@@ -580,6 +580,20 @@
       "topic": "US",
       "importance": 74,
       "summary": "IR-2026-155, Dec. 28, 2026 — The Internal Revenue Service today announced an increase of .5 cents to the optional standard mileage rate for business use of automobiles in 2027, setting the new rate at 76.5 cents per mile.",
+      "business_impact": "Identify US-linked entities and transactions that may need modelling, process or reporting changes.",
+      "client_question": "Which US-linked business flows need to be recalculated or re-documented?"
+    },
+    {
+      "id": "785700d1c0a7fe",
+      "title": "A Historic year of the IRS delivering for American taxpayers",
+      "source": "IRS newsroom",
+      "url": "https://www.irs.gov/newsroom/a-historic-year-of-the-irs-delivering-for-american-taxpayers",
+      "published": "2026-12-30",
+      "date_basis": "retrieved",
+      "jurisdiction": "United States",
+      "topic": "US",
+      "importance": 74,
+      "summary": "IR-2026-157, Dec. 30, 2026 — The Internal Revenue Service today highlighted its 2026 accomplishments, outlining improvements that delivered better service, faster results, and lower costs for American taxpayers.",
       "business_impact": "Identify US-linked entities and transactions that may need modelling, process or reporting changes.",
       "client_question": "Which US-linked business flows need to be recalculated or re-documented?"
     },
@@ -2003,20 +2017,6 @@
       "topic": "DISC",
       "importance": 58,
       "summary": "HMRC's newsletter for software developers for Making Tax Digital for Income Tax.",
-      "business_impact": "Identify new reporting fields, system changes, ownership and evidence needed for compliance.",
-      "client_question": "What new reporting obligation or system control is required?"
-    },
-    {
-      "id": "b3ae22f9eeaae2",
-      "title": "HMRC urges customers not to ignore Simple Assessment letters",
-      "source": "HMRC news",
-      "url": "https://www.gov.uk/government/news/hmrc-urges-customers-not-to-ignore-simple-assessment-letters",
-      "published": "2026-07-28",
-      "date_basis": "published",
-      "jurisdiction": "United Kingdom",
-      "topic": "DISC",
-      "importance": 58,
-      "summary": "HMRC is urging customers who receive a Simple Assessment letter this summer to check it carefully and pay any tax owed by the deadline.",
       "business_impact": "Identify new reporting fields, system changes, ownership and evidence needed for compliance.",
       "client_question": "What new reporting obligation or system control is required?"
     }
