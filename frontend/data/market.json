@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:09:34Z",
+  "generated_at": "2026-12-31T14:24:37Z",
   "segments": [
     {
       "id": "global-tax",
@@ -650,6 +650,20 @@
       "topic": "DISC",
       "importance": 58,
       "summary": "Short and easy-to-follow tax information to share with taxpayers, businesses and tax professionals on digital platforms.",
+      "business_impact": "Identify new reporting fields, system changes, ownership and evidence needed for compliance.",
+      "client_question": "What new reporting obligation or system control is required?"
+    },
+    {
+      "id": "03791417d19a96",
+      "title": "Edition 10: Making Tax Digital for Income Tax — software developer newsletter",
+      "source": "HMRC news",
+      "url": "https://www.gov.uk/government/publications/edition-10-making-tax-digital-for-income-tax-software-developer-newsletter",
+      "published": "2026-12-31",
+      "date_basis": "published",
+      "jurisdiction": "United Kingdom",
+      "topic": "DISC",
+      "importance": 58,
+      "summary": "HMRC's newsletter for software developers for Making Tax Digital for Income Tax.",
       "business_impact": "Identify new reporting fields, system changes, ownership and evidence needed for compliance.",
       "client_question": "What new reporting obligation or system control is required?"
     },
@@ -2003,20 +2017,6 @@
       "topic": "DISC",
       "importance": 58,
       "summary": "Airbus Operations Limited has paid a record £6.4 million compound settlement",
-      "business_impact": "Identify new reporting fields, system changes, ownership and evidence needed for compliance.",
-      "client_question": "What new reporting obligation or system control is required?"
-    },
-    {
-      "id": "d086f7a8cc10f1",
-      "title": "Edition 5: Making Tax Digital for Income Tax — software developer newsletter",
-      "source": "HMRC news",
-      "url": "https://www.gov.uk/government/publications/edition-5-making-tax-digital-for-income-tax-software-developer-newsletter",
-      "published": "2026-07-29",
-      "date_basis": "published",
-      "jurisdiction": "United Kingdom",
-      "topic": "DISC",
-      "importance": 58,
-      "summary": "HMRC's newsletter for software developers for Making Tax Digital for Income Tax.",
       "business_impact": "Identify new reporting fields, system changes, ownership and evidence needed for compliance.",
       "client_question": "What new reporting obligation or system control is required?"
     }
